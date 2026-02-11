@@ -30,8 +30,8 @@ $text = trim($data->text);
 $apiKey = getenv('GEMINI_API_KEY') ?: "YOUR_GEMINI_API_KEY_HERE";
 $client = new Client($apiKey);
 
-// Choose latest model
-$modelName = 'gemini-2.0-flash';
+// latest model
+$modelName = 'gemini-2.5-flash';
 
 try {
     $response = $client
