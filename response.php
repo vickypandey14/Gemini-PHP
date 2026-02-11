@@ -13,7 +13,7 @@ $data = json_decode(file_get_contents("php://input"));
 $inputText = $data->text ?? '';
 
 // Choose model
-$modelName = 'gemini-2.0-flash';
+$modelName = 'gemini-2.5-flash';
 
 // Generate response
 $response = $client->generativeModel($modelName)->generateContent(
